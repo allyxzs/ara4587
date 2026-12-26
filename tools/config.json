@@ -1,0 +1,33 @@
+{
+ "n": 4587,
+ "name": "Word Games Chronicler",
+ "function": "word games chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#8ecae6",
+ "layout": "dial",
+ "port": 45870,
+ "defaults": [
+  38.0,
+  9.5,
+  3.0,
+  8.0
+ ],
+ "result": [
+  28.5,
+  3.56,
+  33.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (word game sessions)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#8ecae6\" opacity=\".55\"/><rect x=\"62\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"none\" stroke=\"#8ecae6\" stroke-width=\"6\"/><rect x=\"43\" y=\"68\" width=\"34\" height=\"34\" rx=\"6\" fill=\"none\" stroke=\"#8ecae6\" stroke-width=\"6\"/><path d=\"M34 47 h14 M72 47 h14 M53 85 h14\" stroke=\"#8ecae6\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
